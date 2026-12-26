@@ -224,4 +224,4 @@ O laboratório não substitui soluções profissionais de segurança, estratégi
 **Adenilson Pereira**
 
 - GitHub: [github.com/adepereira17](https://github.com/adepereira17)
-- LinkedIn: [Adicionar endereço do perfil](https://www.linkedin.com/)
+- LinkedIn: [in/adenilson-pereira](https://www.linkedin.com/in/adenilson-pereira/)
