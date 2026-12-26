@@ -1,0 +1,2 @@
+Laboratório de Cibersegurança THREATLAB.
+Simulação educacional de ransoware utilizando Python.

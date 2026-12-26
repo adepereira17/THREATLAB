@@ -1,0 +1,2 @@
+Este é um documento de teste do THREATLAB.
+Utilizado para validar os mecanismos de criptografia e recuperação.
