@@ -39,3 +39,6 @@ ransomware/laboratorio/chaves/*
 .DS_Store
 Thumbs.db
 desktop.ini
+
+# THREATLAB - Keylogger
+keylogger/laboratorio/logs/*.txt
